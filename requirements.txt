@@ -1,0 +1,6 @@
+# Rendering
+matplotlib>=3.8
+numpy>=1.24
+# Tests: decode PNG/PDF/SVG and inspect physical output dimensions
+Pillow>=10
+PyMuPDF>=1.24

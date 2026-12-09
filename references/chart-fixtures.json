@@ -1,0 +1,12 @@
+{
+  "provenance": "All values are synthetic demonstration data, not research results.",
+  "line": {"x": [2,4,8,12,16], "y": [29.10,29.52,null,29.79,29.80]},
+  "bar": {"labels": ["Base","+ Local","+ Temporal","Full"], "values": [28.8,29.1,29.5,29.8]},
+  "barh": {"labels": ["Baseline","Local attention","Temporal attention","Full model"], "values": [21,25,32,36]},
+  "grouped": {"labels": ["Set A","Set B","Set C"], "series": {"Main":[83,79,86],"Baseline":[76,73,78]}},
+  "dot": {"labels": ["Baseline","Local attention","Temporal attention","Full model"], "values": [0.160,0.145,0.129,0.117]},
+  "scatter": {"x": [18,24,35,47,59,45], "y": [29.1,29.52,29.76,29.79,29.8,29.5]},
+  "heatmap": {"values": [[28.8,29.0,29.1],[29.1,null,29.5],[29.3,29.6,29.8]], "rows": ["2","4","8"], "columns": ["4","8","16"]},
+  "box": {"labels": ["Baseline","Main"], "samples": [[28.8,29.0,29.1,28.9,29.2],[29.4,29.6,29.7,29.5,29.8]]},
+  "errorbar": {"x":[2,4,8,12,16], "mean":[29.1,29.52,29.76,29.79,29.8], "errors":[0.12,0.10,0.08,0.09,0.08], "n":[5,5,5,5,5], "uncertainty":"SD"}
+}

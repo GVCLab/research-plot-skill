@@ -1,0 +1,222 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[review]{cvpr}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[pagebackref,breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+\def\confName{CVPR}
+\def\confYear{2027}
+\title{Adaptive Temporal Context for Efficient Video Reconstruction}
+\author{Synthetic layout fixture}
+
+
+
+% Compact spacing fixture: only positive spacing, official cvpr.sty unchanged.
+\setlength{\floatsep}{6pt}
+\setlength{\dblfloatsep}{6pt}
+\setlength{\textfloatsep}{6pt}
+\setlength{\dbltextfloatsep}{6pt}
+\setlength{\intextsep}{6pt}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{6pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\setlength{\@dblfptop}{0pt}
+\setlength{\@dblfpsep}{6pt}
+\setlength{\@dblfpbot}{0pt plus 1fil}
+\makeatother
+
+\captionsetup{justification=centering,singlelinecheck=false}
+\begin{document}
+\maketitle
+\begin{abstract}
+This is a fictional manuscript for figure-layout evaluation; all numerical
+results and method descriptions are synthetic placeholders. We outline an
+adaptive temporal-context design for video reconstruction and use it to discuss
+quality, computational cost, and uncertainty. A collection of compact figures
+illustrates alternative ways to communicate parameter sweeps and component
+comparisons. The document is intended to assess typography and spatial balance
+inside the official CVPR template, rather than to report scientific findings.
+\end{abstract}
+
+\section{Introduction}
+Video reconstruction requires a model to combine spatial detail with information
+that evolves over time. A narrow temporal neighborhood is inexpensive, but it
+can discard evidence needed to recover an occluded region or stabilize a fine
+texture. A much larger neighborhood increases the amount of available context,
+while also increasing memory traffic and the work performed at each layer.
+Choosing an appropriate context size is therefore a practical design question.
+
+This fictional draft considers a simple adaptive-context architecture. Its purpose
+is to provide realistic academic prose around the accompanying figures, not to
+introduce a validated algorithm. We use a shared frame encoder, a temporal
+aggregation block, and a lightweight reconstruction head as a running example.
+The diagrams and tables describe hypothetical configurations of this system.
+
+Our central question is whether increasing the temporal window continues to
+produce useful improvements once nearby frames already explain most of the
+visible content. The synthetic examples illustrate several ways of presenting
+this question: parameter sweeps, discrete component comparisons, cost--quality
+plots, and distributions across repeated trials. Together, these views separate
+changes in reconstruction quality from changes in computational demand.
+
+\section{Related Work}
+Temporal models can differ in where they exchange information, how they retain
+previous observations, and how frequently they update their internal state.
+Local aggregation offers a compact operating point, whereas broader attention
+can represent longer interactions. Recurrence and memory-based designs provide
+another route to carrying information across frames. This placeholder discussion
+summarizes these design dimensions without attributing results to real papers.
+A complete manuscript would replace this paragraph with verified references
+and a precise account of the closest methods.
+
+\section{Illustrative Method}
+\subsection{Shared frame representation}
+Let $I_t$ denote an input frame and $z_t=E(I_t)$ its encoded representation.
+A shared encoder maps all frames to the same feature space. Keeping this mapping
+fixed across temporal configurations makes the role of the aggregation block
+easier to inspect. In this fictional design, the decoder receives both the
+current representation and an aggregated summary of neighboring frames.
+
+\subsection{Adaptive temporal context}
+For a window $\mathcal{N}_t$, an aggregation module computes
+\begin{equation}
+ h_t = \sum_{\tau\in\mathcal{N}_t} a_{t,\tau}\,V(z_\tau),
+ \qquad \sum_{\tau\in\mathcal{N}_t} a_{t,\tau}=1.
+\end{equation}
+The coefficients describe a hypothetical relevance weighting. A compact window
+may be sufficient in a static region, while a larger one could expose evidence
+from an earlier viewpoint. This equation specifies only the illustrative
+mechanism used in the narrative; it is not an implemented or evaluated model.
+
+The reconstruction head predicts $\widehat I_t=D(z_t,h_t)$. A real implementation
+would need to specify feature resolution, the representation of motion, and the
+cost of updating the context. Here we leave those engineering choices open and
+use the accompanying synthetic measurements solely to exercise the figure
+layouts under several types of experimental presentation.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures/C_teal_orange/fullwidth_three_1.pdf}
+\caption{Synthetic data. Three panels span the full CVPR text width. Quality, throughput, and ablation.}
+\label{fig:full-1}
+\end{figure*}
+\section{Experimental Setup}
+The following values are generated examples, not measurements from a dataset or
+device. We organize them as if they came from a controlled reconstruction study.
+PSNR describes pixel fidelity, LPIPS describes perceptual distance, and latency
+or throughput describes an efficiency axis. Higher and lower preferences are
+shown explicitly in the plots. These different quantities retain their own units.
+
+For the repeated-trial examples, the displayed samples and standard deviations
+are supplied directly as fictional inputs. They do not establish statistical
+significance. Likewise, a missing observation is left absent rather than filled
+with an interpolated value. The compact layouts use short configuration names;
+Base, Local, Temporal, and Full identify the corresponding illustrative variants.
+
+\subsection{Temporal window sweep}
+Figure~\ref{fig:column-1} places reconstruction quality beside throughput.
+The quality curve is designed to flatten at larger windows, illustrating how a
+reader can identify diminishing changes without comparing every entry in a
+numerical table. The adjacent bars use internal labels to preserve horizontal
+space at a narrow column width.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{../figures/C_teal_orange/column_two_1.pdf}
+\caption{Synthetic data. Quality and throughput. A missing quality observation remains unplotted. Short labels Base, Local, Temporal, and Full identify the original configurations.}
+\label{fig:column-1}
+\end{figure}
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures/C_teal_orange/fullwidth_three_2.pdf}
+\caption{Synthetic data. Three panels span the full CVPR text width. Success rate, perception, and quality--cost trade-off.}
+\label{fig:full-2}
+\end{figure*}
+
+\subsection{Component comparisons}
+Figure~\ref{fig:column-2} shows the same style applied to discrete configurations.
+The vertical bars preserve a zero baseline, while the point plot gives a more
+compact view of a small perceptual difference. B, L, T, and F are display aliases
+for the four configurations rather than additional methods.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{../figures/C_teal_orange/column_two_2.pdf}
+\caption{Synthetic data. Discrete ablation and perceptual comparison. B/L/T/F denote baseline, local attention, temporal attention, and the full configuration. All bars start at zero.}
+\label{fig:column-2}
+\end{figure}
+
+\subsection{Quality and computational demand}
+Figure~\ref{fig:column-3} separates comparisons across settings from the relation
+between cost and quality. A highlighted Pareto point is non-dominated only among
+the displayed synthetic candidates. It does not imply a global optimum or a
+benefit under a different hardware or resolution setting.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{../figures/C_teal_orange/column_two_3.pdf}
+\caption{Synthetic data. Method comparison and quality--cost trade-off. Primary/secondary colors mean Main/Reference; stars mark non-dominated observed points, not statistical significance.}
+\label{fig:column-3}
+\end{figure}
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{../figures/C_teal_orange/fullwidth_three_3.pdf}
+\caption{Synthetic data. Three panels span the full CVPR text width. Window sweep, raw repeated trials, and explicitly supplied standard deviations.}
+\label{fig:full-3}
+\end{figure*}
+
+\subsection{Interactions and variability}
+Figure~\ref{fig:column-4} presents a two-parameter sweep next to individual-trial
+summaries. Direct cell values retain the scale of the metric when a side colorbar
+would consume too much room. The gray cell explicitly indicates a missing input.
+The box plot uses raw samples, so its median and spread have a defined basis.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{../figures/C_teal_orange/column_two_4.pdf}
+\caption{Synthetic data. Two-parameter ablation and raw repeated trials. The heatmap reports PSNR in dB, with a fixed color range 28.8--29.8; gray cells are missing.}
+\label{fig:column-4}
+\end{figure}
+
+\subsection{Reported uncertainty}
+Figure~\ref{fig:column-5} shows how a supplied uncertainty measure can remain
+legible in a narrow composition. The neighboring curve repeats a familiar
+configuration as a visual control. The repeated view introduces no additional
+observations and is included to evaluate consistency of the presentation.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth]{../figures/C_teal_orange/column_two_5.pdf}
+\caption{Synthetic data. Reported uncertainty and a repeated layout control. Error bars are the supplied standard deviation with five trials; no uncertainty is inferred from a single mean.}
+\label{fig:column-5}
+\end{figure}
+
+\section{Discussion}
+Figures~\ref{fig:full-1}--\ref{fig:full-3} place three panels across the full text
+width. This arrangement provides more space for axis labels and makes it easier
+to compare different views of the same experimental question. The larger panels
+retain the ordering, numerical values, and missing entries of their narrower
+counterparts. Only display aliases and spacing are adapted to the available area.
+
+A useful figure should explain what is held fixed and what is being compared.
+Increasing visual density is helpful only while the labels remain readable and
+the distinction between observations and annotations stays clear. For example,
+a star can identify a selected point, but its meaning must be stated in the
+caption rather than assumed from its appearance.
+
+\section{Limitations}
+This manuscript is intentionally fictional. It contains no trained model,
+measured benchmark, hardware experiment, or verified claim of novelty. The
+synthetic curves were chosen to expose layout behavior such as gaps, plateaus,
+long labels, and error bars. A real study could show different trends and would
+require matched experimental conditions, explicit uncertainty definitions, and
+an independently justified interpretation of every reported result.
+
+\section{Conclusion}
+We have used an illustrative temporal reconstruction problem to exercise a set
+of compact research figures. The surrounding prose, equations, and captions
+provide a paper-like reading context. The resulting document supports visual
+assessment of two-panel column figures and three-panel full-width figures,
+while keeping all numerical content explicitly synthetic.
+
+\clearpage
+\end{document}

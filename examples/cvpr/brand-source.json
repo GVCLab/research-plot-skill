@@ -1,0 +1,10 @@
+{
+  "source": "local gvclab-page/assets/css/style.scss",
+  "sha256": "8d078c09b6c3ba4c178a87a69275d92e93242356590d15b8783aed11338bc947",
+  "checked_on": "2026-12-09",
+  "primary": "#FE4A04",
+  "secondary": "#0D00B2",
+  "reference": "#5C5A5A",
+  "ink": "#2F2F41",
+  "background": "#FFFFFF"
+}

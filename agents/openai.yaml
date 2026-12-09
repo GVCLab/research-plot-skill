@@ -1,0 +1,4 @@
+interface:
+  display_name: "GVC Research Figure"
+  short_description: "默认以 GVC 风格将实验表格转换为论文图表，提供四套配色与可复现校验"
+  default_prompt: "使用 $research-figure-skill，默认采用 GVC 风格，把这张实验表格转换成适合论文单栏排版的图表，同时生成四套配色供我选择，并提供数据、源码和矢量文件。"

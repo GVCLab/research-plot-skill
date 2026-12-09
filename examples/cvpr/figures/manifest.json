@@ -1,0 +1,398 @@
+[
+  {
+    "palette": "A_gvc",
+    "layout": "column_two",
+    "charts": [
+      "line",
+      "barh"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "A_gvc",
+    "layout": "column_two",
+    "charts": [
+      "bar",
+      "dot"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "A_gvc",
+    "layout": "column_two",
+    "charts": [
+      "grouped",
+      "scatter"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "A_gvc",
+    "layout": "column_two",
+    "charts": [
+      "heatmap",
+      "box"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "A_gvc",
+    "layout": "column_two",
+    "charts": [
+      "errorbar",
+      "line"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "A_gvc",
+    "layout": "fullwidth_three",
+    "charts": [
+      "line",
+      "barh",
+      "bar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "A_gvc",
+    "layout": "fullwidth_three",
+    "charts": [
+      "grouped",
+      "dot",
+      "scatter"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "A_gvc",
+    "layout": "fullwidth_three",
+    "charts": [
+      "heatmap",
+      "box",
+      "errorbar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "column_two",
+    "charts": [
+      "line",
+      "barh"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "column_two",
+    "charts": [
+      "bar",
+      "dot"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "column_two",
+    "charts": [
+      "grouped",
+      "scatter"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "column_two",
+    "charts": [
+      "heatmap",
+      "box"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "column_two",
+    "charts": [
+      "errorbar",
+      "line"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "fullwidth_three",
+    "charts": [
+      "line",
+      "barh",
+      "bar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "fullwidth_three",
+    "charts": [
+      "grouped",
+      "dot",
+      "scatter"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "B_navy_purple",
+    "layout": "fullwidth_three",
+    "charts": [
+      "heatmap",
+      "box",
+      "errorbar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "column_two",
+    "charts": [
+      "line",
+      "barh"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "column_two",
+    "charts": [
+      "bar",
+      "dot"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "column_two",
+    "charts": [
+      "grouped",
+      "scatter"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "column_two",
+    "charts": [
+      "heatmap",
+      "box"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "column_two",
+    "charts": [
+      "errorbar",
+      "line"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "fullwidth_three",
+    "charts": [
+      "line",
+      "barh",
+      "bar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "fullwidth_three",
+    "charts": [
+      "grouped",
+      "dot",
+      "scatter"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "C_teal_orange",
+    "layout": "fullwidth_three",
+    "charts": [
+      "heatmap",
+      "box",
+      "errorbar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "column_two",
+    "charts": [
+      "line",
+      "barh"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "column_two",
+    "charts": [
+      "bar",
+      "dot"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "column_two",
+    "charts": [
+      "grouped",
+      "scatter"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "column_two",
+    "charts": [
+      "heatmap",
+      "box"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "column_two",
+    "charts": [
+      "errorbar",
+      "line"
+    ],
+    "width_in": 3.28125,
+    "height_in": 1.580625,
+    "font_pt": 8,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "fullwidth_three",
+    "charts": [
+      "line",
+      "barh",
+      "bar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "fullwidth_three",
+    "charts": [
+      "grouped",
+      "dot",
+      "scatter"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  },
+  {
+    "palette": "D_violet_cyan",
+    "layout": "fullwidth_three",
+    "charts": [
+      "heatmap",
+      "box",
+      "errorbar"
+    ],
+    "width_in": 6.875,
+    "height_in": 1.6465,
+    "font_pt": 9,
+    "content_gap_in": 0.12
+  }
+]
