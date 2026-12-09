@@ -1,5 +1,7 @@
 # GVC Research Plot Skill
 
+![Table → GVC Research Plot Skill → 各类 Plot](examples/readme/table-to-plots-hero.png)
+
 将实验表格转换为可复现、适合论文排版的图表。默认采用 GVC 橙色风格，同时输出四套配色供选择；支持单栏图、一栏内两图并排、跨双栏三图并排，并附带官方 CVPR 模板中的实际编译示例。
 
 这是给 Codex 等支持 `SKILL.md` 的智能体使用的工作流，加上可独立运行的 Matplotlib 脚本。它会先核对数据和比较条件，再选择图型，不把每张表机械地转换成柱状图。
@@ -12,11 +14,33 @@
 
 以下图表均使用合成数据。可直接比较配色、图型和论文中的排版效果。
 
-### 四套配色直接对比
+### 四套配色：各自的九图总览
 
-同一份数据、相同坐标与标记，仅更换颜色。左上为默认 GVC，右上为深蓝紫，左下为青绿橙，右下为紫青蓝。
+四张总览使用同一份合成数据、相同图型、坐标范围、布局与标注，只改变配色及对应连续色图。每张都包含折线、纵向柱图、横向柱图、分组柱图、点图、散点图、热图、箱线图和误差棒，方便逐图对比。
 
-![四套配色：A GVC、B 深蓝紫、C 青绿橙、D 紫青蓝](examples/readme/palette-options.png)
+#### A · GVC（默认）
+
+品牌橙 + 深蓝 + 深灰。
+
+![A GVC 配色：九种图型总览](examples/readme/gallery-A_gvc.png)
+
+#### B · 深蓝紫
+
+深蓝 + 紫色 + 灰色。
+
+![B 深蓝紫配色：九种图型总览](examples/readme/gallery-B_navy_purple.png)
+
+#### C · 青绿橙
+
+青绿 + 橙色 + 灰色。
+
+![C 青绿橙配色：九种图型总览](examples/readme/gallery-C_teal_orange.png)
+
+#### D · 紫青蓝
+
+紫色 + 青蓝 + 灰色。
+
+![D 紫青蓝配色：九种图型总览](examples/readme/gallery-D_violet_cyan.png)
 
 ### 九种图型
 
@@ -56,7 +80,7 @@
 
 ![官方 CVPR 模板中的实际页面：跨双栏三图与单栏两图](examples/readme/cvpr-page.png)
 
-复现这些预览：运行下文的图库命令，配色预览来自 `palette-options.png`，九类图型来自 `A_gvc/`；两种论文组合来自 `paper_layouts.py`。完整论文及其他配色见上方 PDF 链接。
+复现这些预览：运行下文的图库命令，四套总览来自各配色目录的 `gallery.png`，九类独立图来自 `A_gvc/`；两种论文组合来自 `paper_layouts.py`。完整论文及其他配色见上方 PDF 链接。标题下的流程插画由 imagegen 生成，仅表示输入与输出关系；下方数据图由 Matplotlib 脚本绘制。
 
 ## 能做什么
 
