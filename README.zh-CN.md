@@ -16,6 +16,28 @@
 
 以下图表均使用合成数据。可直接比较配色、图型和论文中的排版效果。
 
+### 使用与未使用 Skill：同一篇论文的全部图表对比
+
+**左侧：普通 Matplotlib 基础方案。右侧：实际使用 `research-plot-skill`。** 两套论文的全部 8 幅组合图（19 个子图，覆盖 9 类图型）均已替换，保持合成数据、正文、caption、CVPR 样式、每幅图的宽高和所在页码一致。两份论文均实际编译两遍，以下是编译后页面的截图。
+
+这是两个具体绘图方案的示意对比，不代表所有未使用 Skill 的输出结果。
+
+[查看完整对比 PDF](examples/skill-comparison/all-figures-before-after.pdf) · [未使用 Skill 的论文](examples/skill-comparison/before-paper.pdf) · [使用 Skill 的论文](examples/skill-comparison/after-paper.pdf)
+
+#### 第 2 页 · 图 1–2
+
+[![CVPR 第 2 页：左侧全部未使用 Skill，右侧全部使用 Skill](examples/skill-comparison/page-2-before-after.png)](examples/skill-comparison/page-2-before-after.png)
+
+#### 第 3 页 · 图 3–5
+
+[![CVPR 第 3 页：左侧全部未使用 Skill，右侧全部使用 Skill](examples/skill-comparison/page-3-before-after.png)](examples/skill-comparison/page-3-before-after.png)
+
+#### 第 4 页 · 图 6–8
+
+[![CVPR 第 4 页：左侧全部未使用 Skill，右侧全部使用 Skill](examples/skill-comparison/page-4-before-after.png)](examples/skill-comparison/page-4-before-after.png)
+
+附带[共用论文源码](examples/skill-comparison/latex/paper.tex)、[数据](examples/skill-comparison/data.json)和[图表清单](examples/skill-comparison/figure-manifest.json)。复现编译：进入 `examples/skill-comparison/latex`，将 `pdflatex -interaction=nonstopmode -halt-on-error -output-directory .. before-paper.tex` 执行两遍，再对 `after-paper.tex` 执行同样操作。两份入口只切换图表目录，共用同一份正文。
+
 ### 四套配色：完整 CVPR 预览稿，四页从左到右
 
 每套预览均直接渲染对应的已编译 CVPR PDF，将完整第 1–4 页按原顺序从左到右排成一行，保留实际正文、图表、caption 和页面布局。点击预览可放大，也可打开对应 PDF 查看清晰的完整页面。

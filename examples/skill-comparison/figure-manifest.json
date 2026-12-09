@@ -1,0 +1,109 @@
+{
+  "figure_count": 8,
+  "panel_count": 19,
+  "chart_types": [
+    "bar",
+    "barh",
+    "box",
+    "dot",
+    "errorbar",
+    "grouped",
+    "heatmap",
+    "line",
+    "scatter"
+  ],
+  "manuscript_sha256": "6408fe6d8d0187544bb53c6c3e64e2f01b73c076d389d95bd1be8e62d083db3b",
+  "figures": [
+    {
+      "figure": "column_two_1",
+      "kinds": [
+        "line",
+        "barh"
+      ],
+      "width_inches": 3.28125,
+      "height_inches": 1.5806250042385526,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    },
+    {
+      "figure": "column_two_2",
+      "kinds": [
+        "bar",
+        "dot"
+      ],
+      "width_inches": 3.28125,
+      "height_inches": 1.5806250042385526,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    },
+    {
+      "figure": "column_two_3",
+      "kinds": [
+        "grouped",
+        "scatter"
+      ],
+      "width_inches": 3.28125,
+      "height_inches": 1.5806250042385526,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    },
+    {
+      "figure": "column_two_4",
+      "kinds": [
+        "heatmap",
+        "box"
+      ],
+      "width_inches": 3.28125,
+      "height_inches": 1.5806250042385526,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    },
+    {
+      "figure": "column_two_5",
+      "kinds": [
+        "errorbar",
+        "line"
+      ],
+      "width_inches": 3.28125,
+      "height_inches": 1.5806250042385526,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    },
+    {
+      "figure": "fullwidth_three_1",
+      "kinds": [
+        "line",
+        "barh",
+        "heatmap"
+      ],
+      "width_inches": 6.875,
+      "height_inches": 1.6464999516805012,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    },
+    {
+      "figure": "fullwidth_three_2",
+      "kinds": [
+        "grouped",
+        "dot",
+        "scatter"
+      ],
+      "width_inches": 6.875,
+      "height_inches": 1.6464999516805012,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    },
+    {
+      "figure": "fullwidth_three_3",
+      "kinds": [
+        "heatmap",
+        "box",
+        "errorbar"
+      ],
+      "width_inches": 6.875,
+      "height_inches": 1.6464999516805012,
+      "before_renderer": "plain Matplotlib",
+      "after_renderer": "research-plot-skill"
+    }
+  ]
+}

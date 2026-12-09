@@ -16,6 +16,28 @@ This repository combines a workflow for Codex and other agents that support `SKI
 
 All plots below use synthetic data. Compare the palettes, chart types, and layouts as they appear in a paper.
 
+### With and without the skill: every figure in the same paper
+
+**Left: plain Matplotlib. Right: actual `research-plot-skill` output.** All 8 figure compositions (19 panels covering 9 chart types) are replaced in both versions. They share the same synthetic data, manuscript, captions, CVPR style, figure widths and heights, and page placement. Both papers were compiled twice; these are screenshots of the actual resulting pages.
+
+This illustrates two specific plotting workflows, not a benchmark of all outputs produced without the skill.
+
+[View the complete comparison PDF](examples/skill-comparison/all-figures-before-after.pdf) · [Without-skill paper](examples/skill-comparison/before-paper.pdf) · [With-skill paper](examples/skill-comparison/after-paper.pdf)
+
+#### Page 2 · Figures 1–2
+
+[![All figures without the skill (left) and with the skill (right), CVPR page 2](examples/skill-comparison/page-2-before-after.png)](examples/skill-comparison/page-2-before-after.png)
+
+#### Page 3 · Figures 3–5
+
+[![All figures without the skill (left) and with the skill (right), CVPR page 3](examples/skill-comparison/page-3-before-after.png)](examples/skill-comparison/page-3-before-after.png)
+
+#### Page 4 · Figures 6–8
+
+[![All figures without the skill (left) and with the skill (right), CVPR page 4](examples/skill-comparison/page-4-before-after.png)](examples/skill-comparison/page-4-before-after.png)
+
+The [shared manuscript source](examples/skill-comparison/latex/paper.tex), [data](examples/skill-comparison/data.json), and [figure manifest](examples/skill-comparison/figure-manifest.json) are included. To recompile, enter `examples/skill-comparison/latex` and run `pdflatex -interaction=nonstopmode -halt-on-error -output-directory .. before-paper.tex` twice, then do the same for `after-paper.tex`. The two drivers select different figure directories while using the same manuscript.
+
 ### Four palettes: complete CVPR proofs, four pages from left to right
 
 Each preview is rendered directly from its compiled CVPR PDF. All four complete pages appear in one row, ordered 1–4 from left to right, preserving the actual manuscript, figures, captions, and layout. Click a preview to enlarge it, or open its PDF for readable full-size pages.
