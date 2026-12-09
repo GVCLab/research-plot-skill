@@ -6,9 +6,57 @@
 
 > **仓库名与调用名：** 仓库是 `research-plot-skill`，为兼容已有安装，Skill 名称仍为 `research-figure-skill`，调用时使用 `$research-figure-skill`。所有示例数值和示例论文正文均为合成内容，不代表研究结果。
 
-![GVC 默认风格：三图并排、白色柱内名称、下方居中子图说明](examples/cvpr/gvc-preview.png)
-
 [查看 GVC 论文示例 PDF](examples/cvpr/A_gvc.pdf) · [查看四套配色合集 PDF](examples/cvpr/cvpr-four-palettes.pdf)
+
+## 图表示例
+
+以下图表均使用合成数据。可直接比较配色、图型和论文中的排版效果。
+
+### 四套配色直接对比
+
+同一份数据、相同坐标与标记，仅更换颜色。左上为默认 GVC，右上为深蓝紫，左下为青绿橙，右下为紫青蓝。
+
+![四套配色：A GVC、B 深蓝紫、C 青绿橙、D 紫青蓝](examples/readme/palette-options.png)
+
+### 九种图型
+
+以下使用默认 GVC 风格；橙色横向柱图内名称为白字，缺失数据保留缺口。图片可点击查看原尺寸。
+
+| 折线图：数值参数变化 | 纵向柱图：离散消融 | 横向柱图：柱内名称 |
+| --- | --- | --- |
+| ![折线图](examples/readme/line.png) | ![纵向柱图](examples/readme/bar.png) | ![横向柱图](examples/readme/barh.png) |
+
+| 分组柱图：跨数据集比较 | 点图：离散方法比较 | 散点图：质量与成本权衡 |
+| --- | --- | --- |
+| ![分组柱图](examples/readme/grouped.png) | ![点图](examples/readme/dot.png) | ![Pareto 散点图](examples/readme/scatter.png) |
+
+| 热图：双超参消融 | 箱线图：原始样本分布 | 误差棒：已提供的不确定性 |
+| --- | --- | --- |
+| ![方形热图](examples/readme/heatmap.png) | ![箱线图](examples/readme/box.png) | ![误差棒图](examples/readme/errorbar.png) |
+
+### 单栏两图：放入双栏论文的一栏
+
+组合宽度为 `\linewidth = 3.28125 in`，主体字 8 pt。图下方的编号与子标题分别居中，柱内名称使用白色。
+
+<img src="examples/cvpr/figures/A_gvc/column_two_1.png" alt="单栏内两图并排：质量和吞吐率" width="48%">
+
+### 双栏三图：横跨双栏版心
+
+组合宽度为 `\textwidth = 6.875 in`，主体字 9 pt。面板更宽、更扁，实际内容边界间距一致。这里与上方示例按近似相同的物理比例展示，页面宽度由 GitHub 视窗决定。
+
+<img src="examples/cvpr/figures/A_gvc/fullwidth_three_1.png" alt="跨双栏三图并排：质量、吞吐率和消融" width="100%">
+
+方形热图在三图组合里仍保持等比例格子：
+
+![跨双栏三图：方形热图、原始样本箱线图和误差棒](examples/cvpr/figures/A_gvc/fullwidth_three_3.png)
+
+### 放入真实 CVPR 模板后的页面
+
+以下为附带 PDF 的第 2 页实际渲染，同页展示跨双栏三图和一栏内两图；正文是明确标注的虚构排版文本。
+
+![官方 CVPR 模板中的实际页面：跨双栏三图与单栏两图](examples/readme/cvpr-page.png)
+
+复现这些预览：运行下文的图库命令，配色预览来自 `palette-options.png`，九类图型来自 `A_gvc/`；两种论文组合来自 `paper_layouts.py`。完整论文及其他配色见上方 PDF 链接。
 
 ## 能做什么
 
