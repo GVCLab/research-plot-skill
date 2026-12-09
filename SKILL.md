@@ -1,9 +1,9 @@
 ---
-name: research-figure-skill
+name: research-plot-skill
 description: 将论文实验表格、LaTeX 表格、CSV 或截图转换为可复现的论文图表。适用于消融、模型规模、窗口参数、方法比较和速度质量权衡，以及紧凑单栏排版、换配色或现有图表修改。
 ---
 
-# Research Figure Skill
+# GVC Research Plot Skill
 
 把表格里的比较关系变成读者一眼能看懂的论文图。默认采用 GVC 风格，服务于 ML/CV 研究：先明确数据支持的观察，再选择视觉编码，保留数值证据和复现材料。不要把每张表机械地转成柱状图。
 

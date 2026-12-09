@@ -6,7 +6,7 @@
 
 这是给 Codex 等支持 `SKILL.md` 的智能体使用的工作流，加上可独立运行的 Matplotlib 脚本。它会先核对数据和比较条件，再选择图型，不把每张表机械地转换成柱状图。
 
-> **仓库名与调用名：** 仓库是 `research-plot-skill`，为兼容已有安装，Skill 名称仍为 `research-figure-skill`，调用时使用 `$research-figure-skill`。所有示例数值和示例论文正文均为合成内容，不代表研究结果。
+> **Skill 名称与调用名：** `research-plot-skill`，调用时使用 `$research-plot-skill`。所有示例数值和示例论文正文均为合成内容，不代表研究结果。
 
 [查看 GVC 论文示例 PDF](examples/cvpr/A_gvc.pdf) · [查看四套配色合集 PDF](examples/cvpr/cvpr-four-palettes.pdf)
 
@@ -107,13 +107,13 @@ python -m pip install -r requirements.txt
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-ln -s "$PWD" "${CODEX_HOME:-$HOME/.codex}/skills/research-figure-skill"
+ln -s "$PWD" "${CODEX_HOME:-$HOME/.codex}/skills/research-plot-skill"
 ```
 
 让 Codex 重新发现 Skills 后，在聊天中调用：
 
 ```text
-使用 $research-figure-skill，把下面的消融表变成论文图。
+使用 $research-plot-skill，把下面的消融表变成论文图。
 默认 GVC 风格，同时给我四套配色，输出 PDF/SVG/PNG、源码和数据。
 这组图放在双栏论文的一栏中，两张并排。
 [粘贴表格]
