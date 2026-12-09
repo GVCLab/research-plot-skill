@@ -1,0 +1,155 @@
+{
+  "description": "Actual PDF crops stacked vertically; no plot redrawing",
+  "render_scale": 2.5,
+  "row_gap_pixels": 20,
+  "palettes": {
+    "A_gvc": {
+      "source": "examples/cvpr/A_gvc.pdf",
+      "source_sha256": "fd9d4181022780c505d51bf9a98154f4c933e94a4a68f0b9c52fa5ddc4e152e5",
+      "output": "cvpr-overview-A_gvc.png",
+      "crops": [
+        {
+          "page": 2,
+          "figure": 1,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 3,
+          "figure": 3,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 4,
+          "figure": 6,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            224.308349609375
+          ]
+        }
+      ]
+    },
+    "B_navy_purple": {
+      "source": "examples/cvpr/B_navy_purple.pdf",
+      "source_sha256": "dac7b4c6b3a373a135e8f1de749b3fe91d862776bbc59a2e13ee95908d701481",
+      "output": "cvpr-overview-B_navy_purple.png",
+      "crops": [
+        {
+          "page": 2,
+          "figure": 1,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 3,
+          "figure": 3,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 4,
+          "figure": 6,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            224.308349609375
+          ]
+        }
+      ]
+    },
+    "C_teal_orange": {
+      "source": "examples/cvpr/C_teal_orange.pdf",
+      "source_sha256": "dc4b03afa7e8dd9aa29542c7a9af8dcb22e09daac34e62e93346f5633f523b7b",
+      "output": "cvpr-overview-C_teal_orange.png",
+      "crops": [
+        {
+          "page": 2,
+          "figure": 1,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 3,
+          "figure": 3,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 4,
+          "figure": 6,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            224.308349609375
+          ]
+        }
+      ]
+    },
+    "D_violet_cyan": {
+      "source": "examples/cvpr/D_violet_cyan.pdf",
+      "source_sha256": "b3b9d7a46936b38cd7b51c5aedede06f6c64d087fca57eca7a180fda675ac0e1",
+      "output": "cvpr-overview-D_violet_cyan.png",
+      "crops": [
+        {
+          "page": 2,
+          "figure": 1,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 3,
+          "figure": 3,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            213.349365234375
+          ]
+        },
+        {
+          "page": 4,
+          "figure": 6,
+          "rect_pdf_points": [
+            55,
+            68,
+            557,
+            224.308349609375
+          ]
+        }
+      ]
+    }
+  }
+}
