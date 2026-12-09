@@ -16,33 +16,33 @@ This repository combines a workflow for Codex and other agents that support `SKI
 
 All plots below use synthetic data. Compare the palettes, chart types, and layouts as they appear in a paper.
 
-### Four palettes: nine-chart overviews cropped from CVPR proofs
+### Four palettes: complete CVPR proofs, four pages from left to right
 
-These images are cropped directly from the three-panel, full-width figures on pages 2, 3, and 4 of each compiled CVPR PDF. They retain the actual captions and are stacked vertically at the same scale, without redrawing the plots. All four palettes use identical crop regions and cover nine chart types, making it easy to compare colors, font sizes, and spacing in the actual paper layout.
+Each preview is rendered directly from its compiled CVPR PDF. All four complete pages appear in one row, ordered 1–4 from left to right, preserving the actual manuscript, figures, captions, and layout. Click a preview to enlarge it, or open its PDF for readable full-size pages.
 
 #### A · GVC (default)
 
-Brand orange + deep blue + dark gray.
+Brand orange + deep blue + dark gray. [View PDF](examples/cvpr/A_gvc.pdf)
 
-![A GVC palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-A_gvc.png)
+[![A · GVC (default): complete CVPR PDF pages 1–4, left to right](examples/readme/cvpr-pages-A_gvc.png)](examples/readme/cvpr-pages-A_gvc.png)
 
 #### B · Navy and purple
 
-Navy + purple + gray.
+Navy + purple + gray. [View PDF](examples/cvpr/B_navy_purple.pdf)
 
-![B navy and purple palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-B_navy_purple.png)
+[![B · Navy and purple: complete CVPR PDF pages 1–4, left to right](examples/readme/cvpr-pages-B_navy_purple.png)](examples/readme/cvpr-pages-B_navy_purple.png)
 
 #### C · Teal and orange
 
-Teal + orange + gray.
+Teal + orange + gray. [View PDF](examples/cvpr/C_teal_orange.pdf)
 
-![C teal and orange palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-C_teal_orange.png)
+[![C · Teal and orange: complete CVPR PDF pages 1–4, left to right](examples/readme/cvpr-pages-C_teal_orange.png)](examples/readme/cvpr-pages-C_teal_orange.png)
 
 #### D · Violet and cyan
 
-Violet + cyan + gray.
+Violet + cyan + gray. [View PDF](examples/cvpr/D_violet_cyan.pdf)
 
-![D violet and cyan palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-D_violet_cyan.png)
+[![D · Violet and cyan: complete CVPR PDF pages 1–4, left to right](examples/readme/cvpr-pages-D_violet_cyan.png)](examples/readme/cvpr-pages-D_violet_cyan.png)
 
 ### Nine chart types
 
@@ -82,7 +82,7 @@ This is a rendering of page 2 of the bundled PDF. It shows both three plots acro
 
 ![Actual page in the official CVPR template, showing both layouts](examples/readme/cvpr-page.png)
 
-To reproduce these previews, use the gallery command below. The four overviews come directly from compiled CVPR PDFs; run `python scripts/render_cvpr_previews.py` to crop them again. Page numbers, crop regions, and source PDF hashes are recorded in the [crop provenance file](examples/readme/cvpr-overviews.json). Individual chart examples come from `A_gvc/`, and the two paper layouts come from `paper_layouts.py`. See the PDF links above for the complete documents and other palettes. The header illustration was generated with imagegen to show the input–output relationship; the data plots below it were drawn with Matplotlib scripts.
+To reproduce the four-page previews, run `python scripts/render_cvpr_pages.py`. Source PDF hashes, page order, and rendering dimensions are recorded in the [page-preview provenance file](examples/readme/cvpr-pages.json). Individual chart examples come from the gallery command below (`A_gvc/`), and the two paper layouts come from `paper_layouts.py`. The header illustration was generated with imagegen to show the input–output relationship; the data plots were drawn with Matplotlib scripts.
 
 ## Features
 
@@ -123,6 +123,8 @@ of a two-column paper.
 ```
 
 The skill supports both automatic selection for relevant tasks and explicit invocation. Running the scripts below does not require Codex.
+
+Skill instructions: [English](SKILL.md) · [简体中文](SKILL.zh-CN.md). `SKILL.md` is the English entry point loaded by agents; the Chinese translation is kept separately.
 
 ## Quick start
 
@@ -276,12 +278,14 @@ Release validation on 2026-12-09: all 110 tests passed with no skips, including 
 ## Repository structure
 
 ```text
-SKILL.md                       Agent workflow entry point
+SKILL.md                       English agent workflow entry point
+SKILL.zh-CN.md                 Chinese translation of the workflow
 agents/openai.yaml             Codex display metadata and default invocation
 scripts/
   paper_style.py               GVC/four palettes, dimensions, tight export
   figure_charts.py             Nine chart types and annotation bounds
   render_gallery.py            Chart galleries
+  render_cvpr_pages.py         Four-page horizontal PDF previews
   paper_layouts.py             Two plots in one column, three across two columns
   build_paper_proof.py         Full-page proofs at physical size
 references/

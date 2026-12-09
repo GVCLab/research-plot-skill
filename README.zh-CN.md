@@ -16,33 +16,33 @@
 
 以下图表均使用合成数据。可直接比较配色、图型和论文中的排版效果。
 
-### 四套配色：CVPR 预览稿中的九图总览
+### 四套配色：完整 CVPR 预览稿，四页从左到右
 
-以下直接截取各套已编译 CVPR PDF 第 2、3、4 页的跨双栏三图区域，保留实际 caption，并按原比例纵向拼接；不重新绘制图表。四套使用完全相同的裁切范围，覆盖九种图型，便于比较真实论文中的配色、字号和间距。
+每套预览均直接渲染对应的已编译 CVPR PDF，将完整第 1–4 页按原顺序从左到右排成一行，保留实际正文、图表、caption 和页面布局。点击预览可放大，也可打开对应 PDF 查看清晰的完整页面。
 
 #### A · GVC（默认）
 
-品牌橙 + 深蓝 + 深灰。
+品牌橙 + 深蓝 + 深灰。 [查看 PDF](examples/cvpr/A_gvc.pdf)
 
-![A GVC 配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-A_gvc.png)
+[![A · GVC（默认）：CVPR PDF 完整第 1–4 页，从左到右](examples/readme/cvpr-pages-A_gvc.png)](examples/readme/cvpr-pages-A_gvc.png)
 
 #### B · 深蓝紫
 
-深蓝 + 紫色 + 灰色。
+深蓝 + 紫色 + 灰色。 [查看 PDF](examples/cvpr/B_navy_purple.pdf)
 
-![B 深蓝紫配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-B_navy_purple.png)
+[![B · 深蓝紫：CVPR PDF 完整第 1–4 页，从左到右](examples/readme/cvpr-pages-B_navy_purple.png)](examples/readme/cvpr-pages-B_navy_purple.png)
 
 #### C · 青绿橙
 
-青绿 + 橙色 + 灰色。
+青绿 + 橙色 + 灰色。 [查看 PDF](examples/cvpr/C_teal_orange.pdf)
 
-![C 青绿橙配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-C_teal_orange.png)
+[![C · 青绿橙：CVPR PDF 完整第 1–4 页，从左到右](examples/readme/cvpr-pages-C_teal_orange.png)](examples/readme/cvpr-pages-C_teal_orange.png)
 
 #### D · 紫青蓝
 
-紫色 + 青蓝 + 灰色。
+紫色 + 青蓝 + 灰色。 [查看 PDF](examples/cvpr/D_violet_cyan.pdf)
 
-![D 紫青蓝配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-D_violet_cyan.png)
+[![D · 紫青蓝：CVPR PDF 完整第 1–4 页，从左到右](examples/readme/cvpr-pages-D_violet_cyan.png)](examples/readme/cvpr-pages-D_violet_cyan.png)
 
 ### 九种图型
 
@@ -82,7 +82,7 @@
 
 ![官方 CVPR 模板中的实际页面：跨双栏三图与单栏两图](examples/readme/cvpr-page.png)
 
-复现这些预览：运行下文的图库命令，四套总览直接来自已编译 CVPR PDF，运行 `python scripts/render_cvpr_previews.py` 可重新截取，裁切页码、范围和源 PDF 哈希见 [截图来源记录](examples/readme/cvpr-overviews.json)，九类独立图来自 `A_gvc/`；两种论文组合来自 `paper_layouts.py`。完整论文及其他配色见上方 PDF 链接。标题下的流程插画由 imagegen 生成，仅表示输入与输出关系；下方数据图由 Matplotlib 脚本绘制。
+复现四页平铺预览：运行 `python scripts/render_cvpr_pages.py`；源 PDF 哈希、页序和渲染尺寸见 [页面预览来源记录](examples/readme/cvpr-pages.json)。九类独立图来自下文图库命令生成的 `A_gvc/`，两种论文组合来自 `paper_layouts.py`。标题下的流程插画由 imagegen 生成，仅表示输入与输出关系；数据图由 Matplotlib 脚本绘制。
 
 ## 能做什么
 
@@ -122,6 +122,8 @@ ln -s "$PWD" "${CODEX_HOME:-$HOME/.codex}/skills/research-plot-skill"
 ```
 
 该 Skill 可以自动被相关任务选中，也可以显式调用。独立运行下列脚本不需要 Codex。
+
+Skill 指令：[English](SKILL.md) · [简体中文](SKILL.zh-CN.md)。智能体默认读取英文入口 `SKILL.md`，中文翻译单独保留。
 
 ## 快速体验
 
@@ -273,12 +275,14 @@ RESEARCH_CVPR_FIXTURE="$PWD/examples/cvpr" python -m unittest discover -s tests 
 ## 仓库结构
 
 ```text
-SKILL.md                       智能体工作流入口
+SKILL.md                       英文智能体工作流入口
+SKILL.zh-CN.md                 工作流中文翻译
 agents/openai.yaml             Codex 展示信息和默认调用
 scripts/
   paper_style.py               GVC/四套配色、尺寸、tight 导出
   figure_charts.py             九类图型与标注边界检查
   render_gallery.py            图型图库
+  render_cvpr_pages.py         PDF 四页横向平铺预览
   paper_layouts.py             一栏两图、跨双栏三图
   build_paper_proof.py         物理尺寸整页校样
 references/
