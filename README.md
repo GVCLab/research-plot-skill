@@ -1,6 +1,6 @@
 # GVC Research Plot Skill
 
-![Table → GVC Research Plot Skill → 各类 Plot](examples/readme/table-to-plots-hero.png)
+![Table → GVC Research Plot Skill → 各类 Plot](examples/readme/table-to-plots-hero-v2.png)
 
 将实验表格转换为可复现、适合论文排版的图表。默认采用 GVC 橙色风格，同时输出四套配色供选择；支持单栏图、一栏内两图并排、跨双栏三图并排，并附带官方 CVPR 模板中的实际编译示例。
 
