@@ -1,99 +1,101 @@
 # GVC Research Plot Skill
 
-![Table → GVC Research Plot Skill → 各类 Plot](examples/readme/table-to-plots-hero-v2.png)
+**English** | [简体中文](README.zh-CN.md)
 
-将实验表格转换为可复现、适合论文排版的图表。默认采用 GVC 橙色风格，同时输出四套配色供选择；支持单栏图、一栏内两图并排、跨双栏三图并排，并附带官方 CVPR 模板中的实际编译示例。
+![Table → GVC Research Plot Skill → Plots](examples/readme/table-to-plots-hero-v2.png)
 
-这是给 Codex 等支持 `SKILL.md` 的智能体使用的工作流，加上可独立运行的 Matplotlib 脚本。它会先核对数据和比较条件，再选择图型，不把每张表机械地转换成柱状图。
+Turn experiment tables into reproducible, publication-ready plots. The default GVC orange style comes with four palette options, standalone single-column figures, two plots within one column, and three plots across two columns, plus examples compiled in the official CVPR template.
 
-> **Skill 名称与调用名：** `research-plot-skill`，调用时使用 `$research-plot-skill`。所有示例数值和示例论文正文均为合成内容，不代表研究结果。
+This repository combines a workflow for Codex and other agents that support `SKILL.md` with standalone Matplotlib scripts. It checks the data and comparison conditions before choosing a chart type, rather than turning every table into a bar chart.
 
-[查看 GVC 论文示例 PDF](examples/cvpr/A_gvc.pdf) · [查看四套配色合集 PDF](examples/cvpr/cvpr-four-palettes.pdf)
+> **Skill name and invocation:** `research-plot-skill`; invoke it with `$research-plot-skill`. All example values and the example manuscript text are synthetic and do not represent research findings.
 
-## 图表示例
+[View the GVC paper example PDF](examples/cvpr/A_gvc.pdf) · [View all four palettes in one PDF](examples/cvpr/cvpr-four-palettes.pdf)
 
-以下图表均使用合成数据。可直接比较配色、图型和论文中的排版效果。
+## Plot examples
 
-### 四套配色：CVPR 预览稿中的九图总览
+All plots below use synthetic data. Compare the palettes, chart types, and layouts as they appear in a paper.
 
-以下直接截取各套已编译 CVPR PDF 第 2、3、4 页的跨双栏三图区域，保留实际 caption，并按原比例纵向拼接；不重新绘制图表。四套使用完全相同的裁切范围，覆盖九种图型，便于比较真实论文中的配色、字号和间距。
+### Four palettes: nine-chart overviews cropped from CVPR proofs
 
-#### A · GVC（默认）
+These images are cropped directly from the three-panel, full-width figures on pages 2, 3, and 4 of each compiled CVPR PDF. They retain the actual captions and are stacked vertically at the same scale, without redrawing the plots. All four palettes use identical crop regions and cover nine chart types, making it easy to compare colors, font sizes, and spacing in the actual paper layout.
 
-品牌橙 + 深蓝 + 深灰。
+#### A · GVC (default)
 
-![A GVC 配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-A_gvc.png)
+Brand orange + deep blue + dark gray.
 
-#### B · 深蓝紫
+![A GVC palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-A_gvc.png)
 
-深蓝 + 紫色 + 灰色。
+#### B · Navy and purple
 
-![B 深蓝紫配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-B_navy_purple.png)
+Navy + purple + gray.
 
-#### C · 青绿橙
+![B navy and purple palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-B_navy_purple.png)
 
-青绿 + 橙色 + 灰色。
+#### C · Teal and orange
 
-![C 青绿橙配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-C_teal_orange.png)
+Teal + orange + gray.
 
-#### D · 紫青蓝
+![C teal and orange palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-C_teal_orange.png)
 
-紫色 + 青蓝 + 灰色。
+#### D · Violet and cyan
 
-![D 紫青蓝配色：CVPR PDF 实际截图九图总览](examples/readme/cvpr-overview-D_violet_cyan.png)
+Violet + cyan + gray.
 
-### 九种图型
+![D violet and cyan palette: nine-chart overview cropped from the actual CVPR PDF](examples/readme/cvpr-overview-D_violet_cyan.png)
 
-以下使用默认 GVC 风格；橙色横向柱图内名称为白字，缺失数据保留缺口。图片可点击查看原尺寸。
+### Nine chart types
 
-| 折线图：数值参数变化 | 纵向柱图：离散消融 | 横向柱图：柱内名称 |
+These examples use the default GVC style. Labels inside orange horizontal bars are white, and missing observations remain gaps. Click an image to view it at full resolution.
+
+| Line: numeric parameter sweeps | Vertical bars: discrete ablations | Horizontal bars: labels inside bars |
 | --- | --- | --- |
-| ![折线图](examples/readme/line.png) | ![纵向柱图](examples/readme/bar.png) | ![横向柱图](examples/readme/barh.png) |
+| ![Line chart](examples/readme/line.png) | ![Vertical bar chart](examples/readme/bar.png) | ![Horizontal bar chart](examples/readme/barh.png) |
 
-| 分组柱图：跨数据集比较 | 点图：离散方法比较 | 散点图：质量与成本权衡 |
+| Grouped bars: comparisons across datasets | Dots: discrete method comparisons | Scatter: quality–cost trade-offs |
 | --- | --- | --- |
-| ![分组柱图](examples/readme/grouped.png) | ![点图](examples/readme/dot.png) | ![Pareto 散点图](examples/readme/scatter.png) |
+| ![Grouped bar chart](examples/readme/grouped.png) | ![Dot plot](examples/readme/dot.png) | ![Pareto scatter plot](examples/readme/scatter.png) |
 
-| 热图：双超参消融 | 箱线图：原始样本分布 | 误差棒：已提供的不确定性 |
+| Heatmap: two-parameter ablations | Box plot: raw sample distributions | Error bars: supplied uncertainty |
 | --- | --- | --- |
-| ![方形热图](examples/readme/heatmap.png) | ![箱线图](examples/readme/box.png) | ![误差棒图](examples/readme/errorbar.png) |
+| ![Square heatmap](examples/readme/heatmap.png) | ![Box plot](examples/readme/box.png) | ![Error bar chart](examples/readme/errorbar.png) |
 
-### 单栏两图：放入双栏论文的一栏
+### Two plots within one column
 
-组合宽度为 `\linewidth = 3.28125 in`，主体字 8 pt。图下方的编号与子标题分别居中，柱内名称使用白色。
+The combined width is `\linewidth = 3.28125 in`, with 8 pt main text. Panel letters and subtitles are centered below each plot; labels inside the bars are white.
 
-<img src="examples/cvpr/figures/A_gvc/column_two_1.png" alt="单栏内两图并排：质量和吞吐率" width="48%">
+<img src="examples/cvpr/figures/A_gvc/column_two_1.png" alt="Two plots within one column: quality and throughput" width="48%">
 
-### 双栏三图：横跨双栏版心
+### Three plots across two columns
 
-组合宽度为 `\textwidth = 6.875 in`，主体字 9 pt。面板更宽、更扁，实际内容边界间距一致。这里与上方示例按近似相同的物理比例展示，页面宽度由 GitHub 视窗决定。
+The combined width is `\textwidth = 6.875 in`, with 9 pt main text. Panels are wider and shorter, with equal gaps between their actual content bounds. This preview and the one above are displayed at approximately the same physical scale; their on-screen size depends on the GitHub viewport.
 
-<img src="examples/cvpr/figures/A_gvc/fullwidth_three_1.png" alt="跨双栏三图并排：质量、吞吐率和消融" width="100%">
+<img src="examples/cvpr/figures/A_gvc/fullwidth_three_1.png" alt="Three plots across two columns: quality, throughput, and ablation" width="100%">
 
-方形热图在三图组合里仍保持等比例格子：
+Heatmap cells retain equal aspect ratios inside a three-panel layout:
 
-![跨双栏三图：方形热图、原始样本箱线图和误差棒](examples/cvpr/figures/A_gvc/fullwidth_three_3.png)
+![Three plots across two columns: square heatmap, raw-sample box plot, and error bars](examples/cvpr/figures/A_gvc/fullwidth_three_3.png)
 
-### 放入真实 CVPR 模板后的页面
+### An actual page from the CVPR template
 
-以下为附带 PDF 的第 2 页实际渲染，同页展示跨双栏三图和一栏内两图；正文是明确标注的虚构排版文本。
+This is a rendering of page 2 of the bundled PDF. It shows both three plots across two columns and two plots within one column. The manuscript body is explicitly marked as fictional layout text.
 
-![官方 CVPR 模板中的实际页面：跨双栏三图与单栏两图](examples/readme/cvpr-page.png)
+![Actual page in the official CVPR template, showing both layouts](examples/readme/cvpr-page.png)
 
-复现这些预览：运行下文的图库命令，四套总览直接来自已编译 CVPR PDF，运行 `python scripts/render_cvpr_previews.py` 可重新截取，裁切页码、范围和源 PDF 哈希见 [截图来源记录](examples/readme/cvpr-overviews.json)，九类独立图来自 `A_gvc/`；两种论文组合来自 `paper_layouts.py`。完整论文及其他配色见上方 PDF 链接。标题下的流程插画由 imagegen 生成，仅表示输入与输出关系；下方数据图由 Matplotlib 脚本绘制。
+To reproduce these previews, use the gallery command below. The four overviews come directly from compiled CVPR PDFs; run `python scripts/render_cvpr_previews.py` to crop them again. Page numbers, crop regions, and source PDF hashes are recorded in the [crop provenance file](examples/readme/cvpr-overviews.json). Individual chart examples come from `A_gvc/`, and the two paper layouts come from `paper_layouts.py`. See the PDF links above for the complete documents and other palettes. The header illustration was generated with imagegen to show the input–output relationship; the data plots below it were drawn with Matplotlib scripts.
 
-## 能做什么
+## Features
 
-- 读取粘贴表格、CSV/TSV、LaTeX 表格和截图；Excel/PDF 通过智能体所在环境的对应工具读取。
-- 支持折线、纵向柱图、横向柱图、分组柱图、点图、质量与成本散点图、热图、箱线图和误差棒，共九类图型。
-- 每次默认生成 A/B/C/D 四套方案，数据、顺序、坐标范围、几何和标注一致，只更换配色。明确只要单套时遵循当前要求。
-- 输出 PNG 预览、PDF/SVG 矢量图、可运行源码、清洗后数据及来源与检查说明。
-- 按最终论文物理尺寸绘制，以 tight bbox 导出后匹配 `\linewidth` 或 `\textwidth`，保留字体和线宽的点数。
-- 保留缺失值，不虚构数据、误差棒、显著性或未测量的趋势。
+- Read pasted tables, CSV/TSV, LaTeX tables, and screenshots. Excel/PDF input uses the corresponding tools available in the agent's environment.
+- Support nine chart types: lines, vertical bars, horizontal bars, grouped bars, dots, quality–cost scatter plots, heatmaps, box plots, and error bars.
+- Generate A/B/C/D variants by default, keeping data, order, axis ranges, geometry, and annotations identical while changing colors. An explicit request for a single palette takes precedence.
+- Deliver PNG previews, PDF/SVG vector plots, runnable source code, cleaned data, and notes on sources and validation.
+- Draw at the final physical size, matching `\linewidth` or `\textwidth` after tight-bbox export while preserving font and stroke sizes in points.
+- Preserve missing values without inventing data, error bars, significance, or unmeasured trends.
 
-## 安装到 Codex
+## Install in Codex
 
-需要 Git、Python 3.10+。建议在虚拟环境中安装依赖。
+Requires Git and Python 3.10+. A virtual environment is recommended.
 
 ```bash
 git clone https://github.com/GVCLab/research-plot-skill.git
@@ -103,41 +105,42 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-将当前仓库作为 Skill 安装到 Codex 的技能目录。下面通过符号链接复用同一份源码；若目标已存在，先检查已有版本，选择在原位置更新或备份后替换，不要覆盖未保存修改。
+Install the repository in Codex's skills directory. The symlink below reuses the same source tree. If the destination already exists, inspect it first, then update it in place or back it up before replacing it; preserve any unsaved changes.
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 ln -s "$PWD" "${CODEX_HOME:-$HOME/.codex}/skills/research-plot-skill"
 ```
 
-让 Codex 重新发现 Skills 后，在聊天中调用：
+After Codex rediscovers the skills, invoke it in a chat:
 
 ```text
-使用 $research-plot-skill，把下面的消融表变成论文图。
-默认 GVC 风格，同时给我四套配色，输出 PDF/SVG/PNG、源码和数据。
-这组图放在双栏论文的一栏中，两张并排。
-[粘贴表格]
+Use $research-plot-skill to turn the ablation table below into paper figures.
+Use the default GVC style and provide all four palettes, PDF/SVG/PNG files,
+source code, and data. Place two plots side by side within one column
+of a two-column paper.
+[Paste the table]
 ```
 
-该 Skill 可以自动被相关任务选中，也可以显式调用。独立运行下列脚本不需要 Codex。
+The skill supports both automatic selection for relevant tasks and explicit invocation. Running the scripts below does not require Codex.
 
-## 快速体验
+## Quick start
 
-以下命令从仓库根目录运行，输出到被 Git 忽略的 `generated/`。脚本内置的是合成示例数据。
+Run these commands from the repository root. They write to `generated/`, which Git ignores. The scripts use built-in synthetic example data.
 
-### 九类图型与四套配色
+### Nine chart types and four palettes
 
 ```bash
 python scripts/render_gallery.py --output-dir generated/gallery
 ```
 
-每套目录包含九种独立图的 PNG/PDF/SVG 和图库；输入副本保存为 `data.json`。明确只生成 GVC 一套时：
+Each palette directory contains PNG/PDF/SVG files for nine individual charts and a gallery. A copy of the input is saved as `data.json`. To request only the GVC chart set:
 
 ```bash
 python scripts/render_gallery.py --output-dir generated/gallery-gvc --palette A_gvc
 ```
 
-### 一栏两图、双栏三图
+### Two plots within one column, three across two columns
 
 ```bash
 python scripts/paper_layouts.py \
@@ -147,30 +150,32 @@ python scripts/paper_layouts.py \
 python scripts/build_paper_proof.py --input-dir generated/paper
 ```
 
-宽度单位为英寸。这里采用附带 CVPR 示例的实测宽度；换模板时重新读取真实宽度。每套配色生成 5 组一栏两图、3 组跨双栏三图，覆盖九类图型。`build_paper_proof.py` 生成整页物理尺寸校样，**实际模板校验需使用下面的 LaTeX 示例**。
+Widths are in inches. These values were measured from the bundled CVPR template; measure again when using a different template. Each palette produces five two-panel single-column figures and three three-panel full-width figures, covering all nine chart types. `build_paper_proof.py` creates full-page proofs at physical size; **actual template validation uses the LaTeX example below**.
 
-### Scaling curve 示例
+### Scaling curve example
 
 ```bash
 python references/example_scaling.py --output-dir generated/scaling
 ```
 
-该例保留一个缺失点，展示四套曲线风格与数据文件导出。
+This example retains a missing observation and demonstrates four curve palettes and data export.
 
-## 用自己的表格
+## Use your own tables
 
-在智能体中提供表格及指标单位、↑/↓ 方向、数据来源、实验条件和目标版式。截图会先转录并核对；关键数值不清楚时保留待确认项。
+Provide the agent with your table, metric units, ↑/↓ directions, sources, experiment conditions, and target layout. Screenshots are transcribed and checked first; unclear key values remain unresolved rather than being guessed.
 
 ```text
-把这个窗口消融表画成两张并排的图：质量与速度。
-横轴使用真实窗口间距，缺失数据不要连线。
-用于双栏论文的一栏，linewidth 为 3.28125 in。
-图内用英文，四套配色，默认展示 GVC。
+Turn this window-size ablation table into two side-by-side plots:
+quality and speed. Use the true numeric spacing of window sizes,
+and do not connect across missing values.
+The figures go within one column of a two-column paper;
+linewidth is 3.28125 in. Use English labels and all four palettes,
+with GVC shown by default.
 ```
 
-Python 脚本是显式数据绘图工具，**不是通用 CSV/OCR 命令行转换器**。可修改 `references/chart-fixtures.json` 的示例副本，或编写脚本调用 `scripts/figure_charts.py`；不要在真实实验中误用合成数据。
+The Python scripts draw explicitly supplied data; they are **not a general-purpose CSV/OCR command-line converter**. Modify a copy of `references/chart-fixtures.json` or write a script using `scripts/figure_charts.py`. Replace synthetic data with verified measurements for real experiments.
 
-最小可运行示例（从仓库根目录运行）：
+Minimal runnable example, executed from the repository root:
 
 ```python
 from pathlib import Path
@@ -196,45 +201,45 @@ for palette in PALETTES:
         plt.close(fig)
 ```
 
-完整数据来源、单位和转换记录应随自己的图一并交付；该代码片段只展示绘图接口。
+Include complete data sources, units, and transformation records with your own plots. This snippet only demonstrates the plotting interface.
 
-## 默认风格与排版规则
+## Default style and layout rules
 
-### 四套配色
+### Four palettes
 
-| 键 | 主方法 | 主要对照 | 参考基线 |
+| Key | Main method | Primary comparator | Reference baseline |
 | --- | --- | --- | --- |
-| `A_gvc`（默认） | `#FE4A04` | `#0D00B2` | `#5C5A5A` |
+| `A_gvc` (default) | `#FE4A04` | `#0D00B2` | `#5C5A5A` |
 | `B_navy_purple` | `#244F87` | `#8462AE` | `#888888` |
 | `C_teal_orange` | `#007F78` | `#D77727` | `#888888` |
 | `D_violet_cyan` | `#7045A0` | `#239CAF` | `#888888` |
 
-白底，GVC 文字和坐标轴为 `#2F2F41`。GVC 橙色横向柱图的柱内名称统一白色；热图数字和其他配色的柱内文字根据底色自动选择黑白。同一方法跨图保持颜色、marker 和线型含义。GVC 热图的浅橙/深橙是派生色。颜色来源与适用范围见 [GVC 风格说明](references/gvc-style.md)。
+The background is white; GVC text and axes use `#2F2F41`. Labels inside GVC orange horizontal bars are white. Heatmap values and in-bar labels in other palettes automatically choose black or white based on the background. Keep each method's color, marker, and line-style meaning consistent across plots. Light and dark orange heatmap stops are derived colors. See the [GVC style notes](references/gvc-style.md) for color sources and scope.
 
-### 尺寸、字号、间距
+### Dimensions, font sizes, and spacing
 
-| 用途 | 默认尺寸/字体 | 规则 |
+| Use | Default size / font | Rule |
 | --- | --- | --- |
-| 独立单栏图 | 无模板时暂用 3.35 × 3.35 in，主体约 11 pt | 方形外壳，包含标签和说明 |
-| 一栏两图 | 按该处栏宽，主体 8 pt | 每个面板初始采用方形外壳 |
-| 跨双栏三图 | 按版心宽度，主体 9 pt | 更宽、更扁的面板 |
-| 热图 | 并排小图格内数字 7/8 pt | 格子等比例；方阵绘图区保持方形 |
+| Standalone single-column plot | Without a template: 3.35 × 3.35 in, approximately 11 pt main text | Square outer frame including labels and subtitles |
+| Two plots within one column | Target column width, 8 pt main text | Each panel starts with a square outer frame |
+| Three plots across two columns | Target full text width, 9 pt main text | Wider, shorter panels |
+| Heatmap | 7/8 pt cell values in compact layouts | Equal-aspect cells; square plotting area for square matrices |
 
-- `(a)/(b)/(c)` 和子标题统一放在横轴标签下方，居中于各自绘图区。
-- 整图论文 caption 居中；相邻子图按包含刻度、轴名与说明的实际内容边界计算间距，默认约 3 mm，紧凑且能区分。
-- 导出统一使用 tight bbox；裁边后的宽度匹配目标插入宽度。等比例热图的高度可以自然变化，避免拉伸格子。
-- 长名称优先横向柱内标注，实际测量文字边界；放不下时调整表达，不静默裁切。
-- 字体优先 Arial，环境缺少时可回退到 DejaVu Sans。换字体、内容或模板后应重新渲染检查。
+- Place `(a)/(b)/(c)` and subtitles below the x-axis labels, centered on their respective plotting areas.
+- Center the overall paper caption. Measure gaps between actual content bounds, including ticks, axis labels, and subtitles; the default is approximately 3 mm, compact but clearly separated.
+- Use tight-bbox export and match the cropped width to the target insertion width. Equal-aspect heatmaps can have a natural height to avoid stretching cells.
+- Prefer in-bar labels for long names in horizontal bar charts, and measure their bounds. If they do not fit, revise the presentation rather than silently clipping text.
+- Prefer Arial, with DejaVu Sans as a fallback when unavailable. Render and check again after changing fonts, content, or templates.
 
-详细参数见 [论文布局](references/paper-layouts.md)，选图依据见 [图型决策](references/chart-decisions.md)。当前任务与目标模板要求优先于默认值。
+See [paper layouts](references/paper-layouts.md) for parameters and [chart decisions](references/chart-decisions.md) for chart selection. The current task and target template take precedence over defaults.
 
-## 官方 CVPR 模板验证
+## Official CVPR template validation
 
-仓库附带 [可编译示例](examples/cvpr/latex/A_gvc.tex)、四套 PDF、输入图表及编译日志。模板来自 [cvpr-org/author-kit](https://github.com/cvpr-org/author-kit/tree/7f4a6a18cf2f4b283560fb92aced3137af65bc9f)，固定提交 `7f4a6a18cf2f4b283560fb92aced3137af65bc9f`，示例为 CVPR 2027 review 模式。来源和原样式 SHA-256 记录在 [template-source.json](examples/cvpr/template-source.json)。`cvpr.sty` 保持原样。
+The repository includes a [compilable example](examples/cvpr/latex/A_gvc.tex), four PDFs, input figures, and compilation logs. The template comes from [cvpr-org/author-kit](https://github.com/cvpr-org/author-kit/tree/7f4a6a18cf2f4b283560fb92aced3137af65bc9f), pinned to commit `7f4a6a18cf2f4b283560fb92aced3137af65bc9f`; the example uses CVPR 2027 review mode. The source and original style SHA-256 are recorded in [template-source.json](examples/cvpr/template-source.json). `cvpr.sty` is unchanged.
 
-实际测得单栏宽 3.28125 in、版心宽 6.875 in。示例导言区显式设置了正的浮动图间距和居中 caption；这属于示例配置，不是对官方样式文件的修改。示例正文为用于检查页面排版的英文虚构论文。
+The measured column width is 3.28125 in and the full text width is 6.875 in. The example preamble explicitly sets positive float spacing and centered captions; these are example settings, not changes to the official style file. The English manuscript is fictional text for checking page layout.
 
-需要带相应 LaTeX 宏包的 TeX Live/MacTeX 和 `pdflatex`。重新生成全部输入并编译四套文档：
+You need TeX Live/MacTeX with the required LaTeX packages and `pdflatex`. Regenerate all input figures and compile all four documents:
 
 ```bash
 python scripts/paper_layouts.py \
@@ -250,57 +255,57 @@ cd ../../..
 RESEARCH_CVPR_FIXTURE="$PWD/examples/cvpr" python -m unittest discover -s tests -v
 ```
 
-这会更新四个单独 PDF 和日志；合集 PDF 是发布时的快照，需另行合并才会更新。换模板版本、栏宽或字体后需要重新测量与编译，不能直接沿用旧验证结论。普通整页校样不等于官方模板校验，也不证明投稿合规。
+This updates the four individual PDFs and logs. The combined PDF is a publication snapshot and must be merged separately to update it. Re-measure and recompile after changing template versions, column widths, or fonts; previous validation does not automatically carry over. A generic full-page proof is not official-template validation and does not establish submission compliance.
 
-## 测试
+## Tests
 
 ```bash
-# 基础测试；未指定模板产物时，7 项 CVPR 检查明确跳过
+# Basic tests; the 7 CVPR checks are explicitly skipped without fixture artifacts
 python -m unittest discover -s tests -v
 
-# 完整检查，含仓库附带的实际模板编译产物
+# Complete checks, including the bundled compiled template artifacts
 RESEARCH_CVPR_FIXTURE="$PWD/examples/cvpr" python -m unittest discover -s tests -v
 ```
 
-覆盖数值和标签对应、缺失与零值、零基线、Pareto 四种方向、已提供误差的定义、方形热图、白色柱内名称、四套配色一致性、实际内容间距、PNG/PDF/SVG 解码和物理宽度。CVPR 检查读取实际 PDF 中的字体点数、插图宽度、caption 位置和编译日志，并渲染所有页面。
+Tests cover value–label correspondence, missing and zero values, zero baselines, all four Pareto direction combinations, supplied uncertainty definitions, square heatmaps, white in-bar labels, palette consistency, actual content spacing, PNG/PDF/SVG decoding, and physical widths. CVPR checks inspect actual PDF font sizes, figure widths, caption positions, and compilation logs, and render every page.
 
-集成测试检查的是给定编译产物，不会自行启动 LaTeX；验证修改后的绘图逻辑时，先重新生成图表并编译。自动通过后仍需人工查看最终图，不能证明 OCR 正确、实验公平、统计假设成立或审美通过。完整范围见 [测试说明](references/testing.md)。
+Integration tests inspect the supplied compiled artifacts; they do not launch LaTeX. When validating changes to plotting logic, regenerate and recompile first. Passing automated tests still requires visual review and does not prove OCR accuracy, fair experiments, valid statistical assumptions, or aesthetic quality. See [testing notes](references/testing.md) for the full scope.
 
-本次发布检查（2026-12-09）：110 项测试通过，无跳过，包含上述 7 项 CVPR 产物检查；README 的 Python 示例已实际运行，生成的 PDF 柱内名称为白色。该结果针对本次版本与附带产物，不代替后续修改后的重新验证。
+Release validation on 2026-12-09: all 110 tests passed with no skips, including the 7 CVPR artifact checks. The README's Python example was run, and its PDF was checked for white in-bar labels. This result applies to that validated version and its bundled artifacts; later changes require appropriate revalidation.
 
-## 仓库结构
+## Repository structure
 
 ```text
-SKILL.md                       智能体工作流入口
-agents/openai.yaml             Codex 展示信息和默认调用
+SKILL.md                       Agent workflow entry point
+agents/openai.yaml             Codex display metadata and default invocation
 scripts/
-  paper_style.py               GVC/四套配色、尺寸、tight 导出
-  figure_charts.py             九类图型与标注边界检查
-  render_gallery.py            图型图库
-  paper_layouts.py             一栏两图、跨双栏三图
-  build_paper_proof.py         物理尺寸整页校样
+  paper_style.py               GVC/four palettes, dimensions, tight export
+  figure_charts.py             Nine chart types and annotation bounds
+  render_gallery.py            Chart galleries
+  paper_layouts.py             Two plots in one column, three across two columns
+  build_paper_proof.py         Full-page proofs at physical size
 references/
-  chart-fixtures.json          明确标注的合成示例数据
-  example_scaling.py           可运行曲线示例
-  *.md                        图型、收藏示例、风格、布局和测试依据
+  chart-fixtures.json          Explicitly synthetic example data
+  example_scaling.py           Runnable curve example
+  *.md                        Chart, reference, style, layout, and testing notes
 examples/cvpr/
-  figures/                    四套配色 × 八组组合图
-  latex/                      官方样式与示例论文源码
-  *.pdf / *.log               已编译文档与检查依据
-tests/                         unittest 行为和产物检查
-requirements.txt               Python 依赖最低版本
+  figures/                    Four palettes × eight figure compositions
+  latex/                      Official style and example manuscript source
+  *.pdf / *.log               Compiled documents and validation evidence
+tests/                         unittest behavior and artifact checks
+requirements.txt               Minimum Python dependency versions
 ```
 
-## 常见问题
+## FAQ
 
-**为什么不总用柱状图？** 数值参数适合折线；离散方法适合点图或柱图；质量与成本权衡适合散点；双超参适合热图。不同量纲通常用对齐小多图。
+**Why not always use bar charts?** Numeric parameters suit lines; discrete methods suit dots or bars; quality–cost trade-offs suit scatter plots; two parameters suit heatmaps. Different units usually belong in aligned small multiples.
 
-**为什么缺失点不连线？** 未报告或看不清的数值不等于零，也不代表存在平滑趋势。保留原始缺口。
+**Why leave gaps at missing observations?** An unreported or unreadable value is not zero and does not imply a smooth trend. Preserve the gap.
 
-**为什么柱内长名称会报错？** 边界检查要求文字完整处于柱内。极短柱、零宽柱或长名称可能需要缩写、换行或改用点图；不能靠裁切假装放得下。
+**Why can long in-bar labels raise an error?** Bounds checks require the whole label to fit inside its bar. Very short or zero-width bars and long names may require abbreviations, wrapping, or a dot plot. Clipping would hide the problem.
 
-**更改了数据后图很拥挤怎么办？** 减少刻度、调整可追溯短名、拆分面板或改跨双栏，然后重新渲染，不把整张图缩小来硬塞。
+**What if new data makes the figure crowded?** Reduce ticks, use traceable short names, split panels, or use the full two-column width, then render again. Avoid shrinking the entire figure to force it to fit.
 
-**可以只生成一套吗？** 可以，当前指令优先；图库命令支持 `--palette A_gvc`，自定义脚本使用 `palette_context`。论文组合示例脚本默认生成全部四套。
+**Can I generate just one palette?** Yes. The current request takes precedence. The gallery command supports `--palette A_gvc`, and custom scripts can use `palette_context`. The paper-layout example script generates all four by default.
 
-**依赖与许可证？** Python 依赖见 `requirements.txt`，最低版本不代表所有未来版本均已验证。官方 CVPR 样式保留其原始声明，参见 [第三方说明](THIRD_PARTY_NOTICES.md)。仓库尚未为原创内容指定独立开源许可证。
+**What about dependencies and licensing?** Python dependencies are listed in `requirements.txt`; minimum versions do not imply that all future releases have been validated. The official CVPR style retains its original notices; see [third-party notices](THIRD_PARTY_NOTICES.md). No separate open-source license has yet been specified for this repository's original content.
